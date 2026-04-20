@@ -1,0 +1,25 @@
+appId: com.subtitlegen2.app
+productName: SubtitleGen2
+directories:
+  output: dist
+files:
+  - apps/desktop/dist/**/*
+  - apps/desktop/package.json
+extraResources:
+  - from: backend/dist/subtitlegen-backend
+    to: backend
+    filter:
+      - "**/*"
+  - from: resources/ffmpeg/win64
+    to: ffmpeg/win64
+  - from: resources/models
+    to: models
+win:
+  signAndEditExecutable: false
+  target:
+    - nsis
+    - portable
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true

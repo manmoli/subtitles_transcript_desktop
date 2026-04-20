@@ -1,0 +1,18 @@
+{
+  "name": "subtitlegen2",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local Spanish subtitle transcription desktop app.",
+  "main": "apps/desktop/dist/main/main.js",
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./scripts/dev-start-electron.ps1",
+    "build": "npm --workspace apps/desktop run build",
+    "package:win": "npm run build && electron-builder --win -c electron-builder.yml"
+  },
+  "workspaces": [
+    "apps/desktop"
+  ],
+  "devDependencies": {
+    "electron-builder": "24.13.3"
+  }
+}

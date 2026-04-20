@@ -1,0 +1,272 @@
+:root {
+  color: #17201b;
+  background: #f7f8f5;
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  letter-spacing: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 900px;
+  background: #f7f8f5;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  letter-spacing: 0;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+  min-height: 42px;
+  padding: 0 18px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.screen {
+  width: min(1180px, calc(100vw - 48px));
+  margin: 0 auto;
+  padding: 32px 0;
+}
+
+.intro-band {
+  align-items: center;
+  background: #e7efe8;
+  border: 1px solid #c8d8cb;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px;
+}
+
+.intro-band h1 {
+  font-size: 42px;
+  line-height: 1.05;
+  margin: 4px 0 12px;
+}
+
+.intro-band p {
+  max-width: 660px;
+}
+
+.eyebrow {
+  color: #1d6f54;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d8ddd8;
+  border-radius: 8px;
+  margin-top: 22px;
+  padding: 24px;
+}
+
+.panel-heading,
+.toolbar,
+.file-picker {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.primary {
+  background: #216b55;
+  color: #ffffff;
+}
+
+.secondary {
+  background: #24322d;
+  color: #ffffff;
+}
+
+.link-button {
+  background: transparent;
+  color: #216b55;
+  padding: 0;
+}
+
+.selected-path {
+  background: #f1f4f1;
+  border: 1px solid #d8ddd8;
+  border-radius: 8px;
+  flex: 1;
+  min-height: 42px;
+  overflow: hidden;
+  padding: 11px 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.details-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 20px 0;
+}
+
+.details-grid div {
+  background: #f1f4f1;
+  border: 1px solid #d8ddd8;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+dt {
+  color: #59645f;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+
+dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.error-banner {
+  background: #ffe9df;
+  border: 1px solid #e4a58c;
+  border-radius: 8px;
+  color: #812f1b;
+  margin: 16px 0;
+  padding: 12px;
+}
+
+.success-box {
+  background: #e2f3ec;
+  border: 1px solid #a5d2be;
+  border-radius: 8px;
+  color: #17513d;
+  margin-top: 16px;
+  padding: 12px;
+}
+
+.progress-track {
+  background: #dce2dd;
+  border-radius: 8px;
+  height: 14px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: #d94f35;
+  height: 100%;
+  transition: width 180ms ease;
+}
+
+.editor-layout {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  margin-top: 18px;
+}
+
+.subtitle-table-wrap {
+  border: 1px solid #d8ddd8;
+  border-radius: 8px;
+  max-height: 620px;
+  overflow: auto;
+}
+
+.subtitle-table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.subtitle-table th,
+.subtitle-table td {
+  border-bottom: 1px solid #e2e6e2;
+  padding: 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.subtitle-table th {
+  background: #eef3ef;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.subtitle-table input,
+.subtitle-table textarea {
+  border: 1px solid #c7d0ca;
+  border-radius: 8px;
+  padding: 8px;
+  width: 100%;
+}
+
+.subtitle-table textarea {
+  min-height: 68px;
+  resize: vertical;
+}
+
+.side-panel {
+  align-self: start;
+  background: #24322d;
+  border-radius: 8px;
+  color: #ffffff;
+  padding: 18px;
+}
+
+.caption-preview {
+  background: #101713;
+  border-radius: 8px;
+  line-height: 1.45;
+  min-height: 96px;
+  overflow-wrap: anywhere;
+  padding: 16px;
+  white-space: pre-wrap;
+}
+
+.diagnostics {
+  background: #16201b;
+  border-radius: 8px;
+  color: #e8f1ea;
+  max-height: 620px;
+  overflow: auto;
+  padding: 16px;
+  white-space: pre-wrap;
+}
+
+@media (max-width: 980px) {
+  body {
+    min-width: 0;
+  }
+
+  .screen {
+    width: min(100vw - 24px, 900px);
+    padding: 16px 0;
+  }
+
+  .intro-band,
+  .panel-heading,
+  .toolbar,
+  .file-picker {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .details-grid,
+  .editor-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
